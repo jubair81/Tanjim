@@ -1,7 +1,7 @@
 import { db } from '@/lib/db'
+import { M } from '@/lib/models'
 import { isAdmin } from '@/lib/auth'
 import { NextResponse as R } from 'next/server'
-export const M: any = { projects: db.project, posts: db.post, skills: db.skill, timeline: db.timeline, messages: db.message }
 export async function GET(_: Request, { params }: any) {
   const { m } = await params; const t = M[m]
   if (!t) return R.json([], { status: 404 })
