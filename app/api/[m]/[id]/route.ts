@@ -1,4 +1,4 @@
-import { M } from '../route'
+import { M } from '@/lib/models'
 import { isAdmin } from '@/lib/auth'
 import { NextResponse as R } from 'next/server'
 export async function PUT(req: Request, { params }: any) {
