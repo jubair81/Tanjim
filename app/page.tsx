@@ -26,7 +26,7 @@ export default function Home() {
         <button className="md:hidden" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>☰</button></div>
       {open && <div className="flex flex-col gap-3 px-4 pb-4 md:hidden">{links.map(l => <a key={l} href={`#${l}`} onClick={() => setOpen(false)} className="capitalize">{l}</a>)}<button onClick={toggle} className="text-left">{dark ? '☀️ Light' : '🌙 Dark'}</button></div>}
     </nav>
-    <header id="about" className="mx-auto max-w-5xl px-4 py-24"><p className="text-indigo-500">Hello, I'm</p><h1 className="text-4xl font-bold sm:text-6xl">Your Name</h1>
+    <header id="about" className="mx-auto max-w-5xl px-4 py-24"><p className="text-indigo-500">Hello, I'm</p><h1 className="text-4xl font-bold sm:text-6xl">Md Tanjim Al Jubair</h1>
       <p className="mt-3 h-8 text-xl sm:text-2xl">I'm a {txt}<span className="animate-pulse">|</span></p>
       <div className="mt-6 flex flex-wrap gap-3"><a href="#projects" className="btn">View Projects</a><a href="/resume" className="rounded border border-indigo-600 px-4 py-2">Resume</a></div></header>
     <Sec id="timeline" t="Experience & Education"><div className="space-y-4 border-l-2 border-indigo-500 pl-5">{tl.map(x => <details key={x.id} className="rounded border border-slate-200 p-3 dark:border-slate-800"><summary className="cursor-pointer"><b>{x.title}</b> · {x.org} <span className="text-sm text-slate-500">({x.period}) [{x.kind}]</span></summary><p className="mt-2 whitespace-pre-wrap text-slate-600 dark:text-slate-300">{x.details}</p></details>)}</div></Sec>
