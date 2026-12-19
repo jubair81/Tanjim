@@ -1,0 +1,37 @@
+generator client { provider = "prisma-client-js" }
+datasource db { provider = "postgresql"
+  url = env("DATABASE_URL") }
+model Project { id Int @id @default(autoincrement())
+  title String
+  summary String
+  description String @default("")
+  challenges String @default("")
+  tags String[]
+  image String @default("")
+  demoUrl String @default("")
+  githubUrl String @default("")
+  views Int @default(0) }
+model Post { id Int @id @default(autoincrement())
+  slug String @unique
+  title String
+  content String
+  category String @default("General")
+  views Int @default(0)
+  createdAt DateTime @default(now()) }
+model Skill { id Int @id @default(autoincrement())
+  name String
+  level Int }
+model Timeline { id Int @id @default(autoincrement())
+  kind String
+  title String
+  org String
+  period String
+  details String @default("") }
+model Message { id Int @id @default(autoincrement())
+  name String
+  email String
+  body String
+  read Boolean @default(false)
+  createdAt DateTime @default(now()) }
+model Stat { id String @id
+  count Int @default(0) }

@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}body{overflow-x:hidden;@apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100}
+.in{@apply w-full rounded border border-slate-300 bg-transparent p-2 dark:border-slate-700}
+.btn{@apply rounded bg-indigo-600 px-4 py-2 text-white hover:bg-indigo-500}
+.prose pre{@apply overflow-x-auto rounded p-3 my-3}.prose h1,.prose h2{@apply text-2xl font-bold mt-5}.prose p{@apply my-3}.prose ul{@apply list-disc pl-6}
+@media print{nav,.noprint{display:none!important}}
