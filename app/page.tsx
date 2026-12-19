@@ -6,7 +6,7 @@ export default function Home() {
   const [open, setOpen] = useState(false), [dark, setDark] = useState(false)
   const [projects, setP] = useState<any[]>([]), [posts, setPo] = useState<any[]>([]), [skills, setS] = useState<any[]>([]), [tl, setT] = useState<any[]>([]), [repos, setR] = useState<any[]>([])
   const [q, setQ] = useState(''), [tags, setTags] = useState<string[]>([]), [sel, setSel] = useState<any>(null), [msg, setMsg] = useState({ name: '', email: '', body: '' }), [sent, setSent] = useState('')
-  const words = ['Full-Stack Developer', 'Problem Solver', 'Open-Source Contributor']; const [w, setW] = useState(0), [txt, setTxt] = useState(''), [del, setDel] = useState(false)
+  const words = ['Network Engineer', 'Routing & Switching Specialist', 'FTTH Specialist']; const [w, setW] = useState(0), [txt, setTxt] = useState(''), [del, setDel] = useState(false)
   useEffect(() => {
     setDark(document.documentElement.classList.contains('dark'))
     j('/api/projects').then(setP); j('/api/posts').then(setPo); j('/api/skills').then(setS); j('/api/timeline').then(x => setT([...x].reverse()))
